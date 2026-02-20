@@ -3,7 +3,7 @@ import styles from '../styles/Home.module.css';
 
 // Paste your Google Apps Script Web App URL here after completing the Google Sheets setup.
 // It should look like: https://script.google.com/macros/s/AKfycby.../exec
-const APPS_SCRIPT_URL = 'PASTE_YOUR_WEB_APP_URL_HERE';
+const APPS_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbw_FPMnh9G8oXuO7ru1ACus1EOqOBjsKcrI_9C9KZNXbgXI-UKp_O1iNYS1eeb9CwjI/exec';
 
 export default function Home() {
   const [formData, setFormData] = useState({ name: '', email: '', phone: '', message: '' });
